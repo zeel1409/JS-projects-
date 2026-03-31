@@ -1,0 +1,48 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #c4cfe6;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.btn{
+    background-color: pink;
+    padding: 20px 40px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(10, 20, 30, 0.6);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    color: rgb(23, 22, 22);
+    font-size: 24px;
+    transition: background-color 0.3s ease;
+    position: relative;
+}
+
+.btn::before{
+    content: '';
+    position: absolute;
+    top: var(--ypos);
+    left: var(--xpos);
+    width: 0;
+    height: 0;
+    background-color:rgba(255, 68, 0, 0.781) ;
+    transform: translate(-50%, -50%) scale(0);
+    border-radius: 50%;
+    transition: width 0.4s , height 0.4s;
+}
+
+.btn span{
+    position: relative;
+    z-index: 1;
+}
+
+.btn:hover::before{
+    width: 300px;
+    height: 300px;
+    transform: translate(-50%, -50%) scale(1);
+}

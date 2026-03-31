@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #d39898;
+    margin: 0;
+    font-family: 'Permanent Marker', cursive;
+}
+
+ /* #container {
+    font-size: 40px;
+    font-weight: bold;
+    font-family: sans-serif;
+} */
+
+.cursor {
+    /* display: inline-block; */
+    width: 3px;
+    height: 30px;
+    background: black;
+    margin-left: 4px;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+} 
